@@ -5,7 +5,7 @@ Dashboard interaktif berbasis **Python & Streamlit** untuk menyelesaikan Sistem 
 ## Identitas Kelompok (Kelas 2026B - S1 Kecerdasan Artifisial)
 * **Aldyan Putra Pratama** (26032014015) — *Programmer & Pengembangan Dashboard Streamlit*
 * **Hayfa Nashwa Khirani** (26032014007) — *Analisis Matematis (Tugas 1–3 dan 7) & Penyusunan Laporan*
-* **Vina Deby Oktavia** (26032014005) — *Analisis Matematis (Tugas 4–6 dan 7) & Penyusunan Laporan*
+* **Vina Deby Oktavia** (26032014005) — *Analisis Matematis (Tugas 4–6) & Penyusunan Laporan*
 
 ## Fitur Utama Dashboard
 1. **Simulasi Interaktif Arus Lalu Lintas:** Perhitungan solusi umum SPL ($Ax = b$) menggunakan Gauss-Jordan beserta kontrol *slider* parameter bebas ($t$) untuk menguji batas fisik volume kendaraan ($x_i \ge 0$).
